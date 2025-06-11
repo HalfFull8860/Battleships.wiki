@@ -18,7 +18,9 @@ This endpoint creates a new game session (a match) and saves it to the database.
 •	Description: Initializes a new game with specified players, mode, and rules.
 
 **Request Body (JSON)**
+
 ![image](https://github.com/user-attachments/assets/71e5dc3d-9357-4c50-9ece-e2631dcd590a)
+
 ![image](https://github.com/user-attachments/assets/def46f91-bb2a-4f1e-8616-8e19b3758d72)
 
 **Example Request:**
@@ -52,6 +54,7 @@ Retrieves the current state of a specific game from a specific player's perspect
 •	Description: Used to refresh the game board and get all current information.
 
 **URL Parameters**
+
 ![image](https://github.com/user-attachments/assets/97a84b10-6880-4bd0-9b9f-421577ac1c76)
 
 **Example Request**: http://127.0.0.1:5001/game/TC16LB?player_id=0
@@ -65,6 +68,7 @@ Places one ship on the board for a specific player. This endpoint is only used i
 •	Method: POST
 
 **Request Body (JSON)**
+
 ![image](https://github.com/user-attachments/assets/a0329e84-781b-4eb9-8f80-304ef9f7cc69)
 
 **Example Request:**
@@ -87,6 +91,7 @@ Performs an attack on the opponent's board.
 •	Description: This is the main action for playing a turn.
 
 **Request Body (JSON)**
+
 ![image](https://github.com/user-attachments/assets/fbbe1633-60e1-41a7-99bb-36a01c3d9cfd)
 
 **Example Request:**
